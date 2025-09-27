@@ -1,0 +1,20 @@
+2025-09-16 19:06:55,354 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 19:06:55,751 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 19:06:55,759 - INFO - WeatherStatCalculator initialized successfully
+2025-09-16 19:06:55,850 - INFO - WeatherStatIterator created
+2025-09-16 19:06:55,850 - INFO - Report generated successfully
+2025-09-16 20:07:49,335 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 20:07:49,717 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 20:07:49,724 - INFO - WeatherStatCalculator initialized successfully
+2025-09-16 20:07:49,743 - INFO - WeatherStatIterator created
+2025-09-16 20:07:49,743 - INFO - Report successfully generated
+2025-09-26 20:37:14,563 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:37:14,968 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:37:14,980 - INFO - WeatherStatCalculator initialized successfully
+2025-09-26 20:37:14,998 - INFO - WeatherStatIterator created
+2025-09-26 20:37:14,999 - INFO - Report successfully generated
+2025-09-26 20:41:54,519 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:41:54,953 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:41:54,965 - INFO - WeatherStatCalculator initialized successfully
+2025-09-26 20:41:54,985 - INFO - WeatherStatIterator created
+2025-09-26 20:41:54,985 - INFO - Report successfully generated
